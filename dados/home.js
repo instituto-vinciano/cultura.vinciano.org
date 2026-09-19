@@ -31,12 +31,12 @@
 
 const HOME = {
   "manchete": {
-    "categoria": "Literatura de Cordel",
-    "titulo": "Jornada aborda literatura de cordel e xilogravura em Campina Grande",
-    "resumo": "Realizada na UFCG, a quarta edição do evento reuniu pesquisadores, cordelistas e artistas do Brasil e de Portugal em conferências, mesas-redondas, oficinas, minicursos e grupos de trabalho dedicados à literatura de cordel e à xilogravura.",
+    "categoria": "Literatura",
+    "titulo": "FLILAR ocupa a praça de Lagoa de Roça com literatura e cultura",
+    "resumo": "A quarta edição da festa reuniu escolas, escritores, artistas e manifestações da cultura popular, levando livros, música, dança e arte para o espaço público.",
     "imagem": "assets/home/manchete.jpg",
-    "link": "materias/2026-08-22-literatura-cordel/index.html",
-    "data": "22 de agosto de 2026"
+    "link": "materias/2026-09-18-flilar/index.html",
+    "data": "19 de setembro de 2026"
   },
   "destaques": [
     {

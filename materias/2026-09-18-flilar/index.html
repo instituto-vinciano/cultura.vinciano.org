@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>FLILAR ocupa a praça de Lagoa de Roça com literatura, cultura e participação da comunidade | Paraíba ponto Cultural</title>
+<meta content="Quarta edição da festa reuniu escolas, escritores, artistas e manifestações da cultura popular em Lagoa de Roça." name="description"/>
+<link href="../../styles.css" rel="stylesheet"/>
+<style>
+
+  .materia-page{
+    max-width:980px;
+    margin:0 auto;
+    padding:46px 24px 80px;
+  }
+  .materia-header{
+    max-width:900px;
+    margin:0 auto 30px;
+  }
+  .materia-category{
+    display:inline-block;
+    margin-bottom:12px;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.80rem;
+    font-weight:700;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+  }
+  .materia-title{
+    margin:0 0 18px;
+    font-family:var(--font-head,"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif);
+    font-size:clamp(2.4rem,5vw,4.7rem);
+    line-height:.98;
+    letter-spacing:-.02em;
+  }
+  .materia-summary{
+    max-width:820px;
+    margin:0 0 22px;
+    color:#444;
+    font-size:clamp(1.05rem,1.7vw,1.25rem);
+    line-height:1.5;
+  }
+  .materia-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 18px;
+    padding-top:15px;
+    border-top:1px solid #ddd;
+    color:#666;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.88rem;
+  }
+  .materia-cover{margin:30px auto 38px;}
+  .materia-cover img,.materia-body img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  .materia-cover figcaption,.materia-body figcaption{
+    margin-top:8px;
+    color:#666;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.82rem;
+    line-height:1.4;
+  }
+  .materia-body{
+    max-width:760px;
+    margin:0 auto;
+    font-size:1.08rem;
+    line-height:1.75;
+  }
+  .materia-body p{margin:0 0 1.35em;}
+  .materia-body figure{margin:32px 0;}
+  .materia-footer-note{
+    max-width:760px;
+    margin:48px auto 0;
+    padding-top:20px;
+    border-top:1px solid #ddd;
+    color:#666;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.88rem;
+    line-height:1.5;
+  }
+  .interview-photo{
+    width:min(100%,620px);
+    margin:32px auto;
+  }
+  .interview-photo.left,
+  .interview-photo.right{
+    float:none;
+    margin:32px auto;
+  }
+  .interview-photo img{width:100%;height:auto;display:block;}
+  .interview-q{
+    font-weight:700;
+    margin-top:1.7em !important;
+    margin-bottom:.7em !important;
+  }
+  .interview-a strong{
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+  }
+  .materia-body::after{content:"";display:block;clear:both;}
+  @media(max-width:700px){
+    .materia-page{padding:32px 18px 60px;}
+    .materia-title{font-size:clamp(2.1rem,12vw,3.4rem);}
+    .materia-body{font-size:1.02rem;}
+    .interview-photo.left,.interview-photo.right{
+      float:none;
+      width:100%;
+      margin:28px 0;
+    }
+  }
+
+
+  .materia-body h2{
+    margin:2.15em 0 .75em;
+    font-family:var(--font-head,"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif);
+    font-size:1.65rem; line-height:1.1;
+  }
+  .materia-body blockquote{
+    margin:30px 0; padding:2px 0 2px 20px;
+    border-left:3px solid #111; font-size:1.12rem; line-height:1.65;
+  }
+  .photo-placeholder,.photo-slot{
+    min-height:300px; display:flex; align-items:center; justify-content:center;
+    margin:32px 0; padding:24px; border:1px dashed #aaa; background:#f4f4f4;
+    color:#777; text-align:center;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif); font-size:.88rem;
+  }
+  .interview-link,.related-link{
+    margin:18px 0 30px;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.92rem; font-weight:700;
+  }
+  .interview-link a,.related-link a{color:inherit;text-decoration:underline;text-underline-offset:3px;}
+
+
+  .materia-body .interview-link a,
+  .materia-body .related-link a{
+    color:inherit !important;
+    text-decoration-line:underline !important;
+    text-decoration-thickness:1px;
+    text-underline-offset:4px;
+  }
+
+
+  .materia-cover{
+    margin-bottom:52px;
+  }
+  .materia-body > .photo-placeholder:first-of-type,
+  .materia-body > .photo-slot:first-of-type,
+  .materia-body > figure:first-of-type{
+    margin-top:46px;
+  }
+
+
+  .materia-body .photo-placeholder + .photo-placeholder,
+  .materia-body figure + figure,
+  .materia-body .photo-placeholder + figure,
+  .materia-body figure + .photo-placeholder{
+    margin-top:72px !important;
+  }
+
+  /* Respiro específico entre a capa e o primeiro elemento visual do corpo */
+  .materia-cover{
+    margin-bottom:64px !important;
+  }
+  .materia-body > .photo-placeholder:first-child,
+  .materia-body > figure:first-child{
+    margin-top:56px !important;
+  }
+
+
+  .materia-cover{margin:30px auto 52px !important;}
+  .materia-body{padding-top:0;}
+
+
+  .materia-cover img,
+  .materia-body figure img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="materia-page">
+<header class="materia-header">
+  <div class="materia-category">LITERATURA</div>
+  <h1 class="materia-title">FLILAR ocupa a praça de Lagoa de Roça com literatura, cultura e participação da comunidade</h1>
+  <p class="materia-summary">Quarta edição da festa reuniu escolas, escritores, artistas e manifestações da cultura popular em Lagoa de Roça.</p>
+  <div class="materia-meta">
+    <span>Texto e fotografias: Carlos Alberto — Paraíba ponto Cultural</span>
+    <time datetime="2026-09-18">18 de setembro de 2026</time>
+    <span>Lagoa de Roça, PB</span>
+  </div>
+</header>
+
+<figure class="materia-cover">
+  <img src="flilar-2026-capa.jpg" alt="FLILAR 2026 na Praça do Cristo Redentor"/>
+  <figcaption>FLILAR 2026, em Lagoa de Roça. Foto: Paraíba ponto Cultural</figcaption>
+</figure>
+
+<article class="materia-body">
+<p>A Praça do Cristo Redentor, em São Sebastião de Lagoa de Roça, se transformou em espaço para livros, música, dança e diferentes expressões artísticas durante a quarta edição da Festa Literária de Lagoa de Roça (FLILAR). Na noite de 18 de setembro, o Paraíba ponto Cultural acompanhou parte da programação do evento, que reuniu estudantes, escritores, artistas e moradores do município.</p>
+
+<p>A ocupação do espaço público foi justamente um dos aspectos destacados pela organização nesta edição. Para Isabelly Chaves, uma das responsáveis pela festa, a mudança ampliou o acesso à programação. “Nós saímos de espaços fechados, em que o público é limitado, para ir para um território que é público, em que os transeuntes têm acesso.”</p>
+
+<p>Cerca de dez escolas participaram da edição de 2026. Segundo Evyllen Fernandes, o envolvimento vem aumentando à medida que as próprias escolas percebem a oportunidade de apresentar à comunidade os trabalhos de leitura desenvolvidos pelos estudantes.</p>
+
+<p>A festa que chega à praça, porém, começa muito antes. De acordo com Isabelly, a FLILAR é construída desde o início do ano por meio dos projetos e parcerias desenvolvidos junto às escolas. O núcleo da organização é formado pelas professoras Isabelly, Evyllen e Anielle, ao qual se somam monitores e integrantes da comunidade durante a realização do evento.</p>
+
+<figure><img src="equipe-flilar-2026.jpg" alt="Equipe da FLILAR" loading="lazy"/><figcaption>Equipe da FLILAR durante a quarta edição da festa literária.</figcaption></figure>
+
+<p class="readmore"><a href="entrevista.html">Leia a entrevista completa com Isabelly Chaves e Evyllen Fernandes →</a></p>
+
+<p>A ocupação do espaço público também ganhou forma com a Banda Filarmônica São Sebastião, que percorreu a via principal de São Sebastião de Lagoa de Roça até chegar à Praça do Cristo Redentor, onde estava montado o palco da FLILAR.</p>
+
+<figure><img src="banda-filarmonica-sao-sebastiao.jpg" alt="Banda Filarmônica São Sebastião" loading="lazy"/><figcaption>Banda Filarmônica São Sebastião percorre a cidade em direção à Praça do Cristo Redentor.</figcaption></figure>
+
+<h2>Tradição, memória e consciência</h2>
+
+<p>A programação também contou com a apresentação da <strong>Comunidade Matuta</strong>, quadrilha de São Sebastião de Lagoa de Roça que iniciou suas atividades há 30 anos, no sítio Manguape. Atualmente coordenado por Sula Paz, Maria Paz e Roseane Paz, o grupo mantém uma trajetória familiar dedicada à preservação das tradições e da cultura da região.</p>
+
+<figure><img src="comunidade-matuta-01.jpg" alt="Comunidade Matuta durante apresentação" loading="lazy"/><figcaption>Comunidade Matuta durante apresentação na FLILAR 2026.</figcaption></figure>
+
+<p>Na FLILAR, a apresentação também trouxe para a quadrilha uma discussão sobre a violência contra a mulher. Com o mote <strong>“Não é não”</strong>, o tema foi incorporado à encenação e ganhou força no momento final, quando integrantes entraram em cena levando fotografias de mulheres vítimas de feminicídio. A homenagem partia de uma história vivida dentro da própria comunidade da quadrilha e se ampliava para outras mulheres atingidas pela violência.</p>
+
+<figure><img src="comunidade-matuta-02.jpg" alt="Comunidade Matuta no momento final da apresentação" loading="lazy"/><figcaption>Apresentação da Comunidade Matuta abordou a violência contra a mulher sob o mote “Não é não”.</figcaption></figure>
+
+<p>A participação da Comunidade Matuta reuniu, assim, tradição e consciência sobre uma questão do presente. Ao lado da dança e dos elementos próprios da quadrilha, a apresentação abriu espaço para memória e sensibilização diante da violência contra a mulher.</p>
+
+<h2>Os homenageados da quarta edição</h2>
+
+<p>Entre os homenageados da quarta edição estiveram os escritores Mirtes Sulpino e José Carlos Silva. Segundo a organização, a escolha considerou a presença da natureza e da Caatinga nas obras dos dois autores, além da possibilidade de trabalhar seus textos com estudantes de diferentes faixas etárias.</p>
+
+<figure><img src="mirtes-sulpino-flilar.jpg" alt="Mirtes Sulpino na FLILAR" loading="lazy"/><figcaption>Mirtes Sulpino, uma das homenageadas da quarta edição da FLILAR.</figcaption></figure>
+
+<p>Mirtes Sulpino, fundadora da Festa Literária de Boqueirão (FLIBO), acompanhou naquela noite apresentações construídas pelos estudantes a partir de sua produção literária. Para a escritora, festas e feiras criam uma oportunidade para que o livro ultrapasse os espaços onde habitualmente é encontrado: “o livro sai um pouco da sala de aula, ele sai da estante, ele vem para a praça, ele vem para o diálogo”.</p>
+
+<p class="readmore"><a href="mirtes-sulpino.html">Leia a entrevista completa com Mirtes Sulpino →</a></p>
+
+<h2>Três livros, diferentes caminhos</h2>
+
+<p>A noite também abriu espaço para lançamentos de três autores em momentos distintos de suas trajetórias literárias.</p>
+
+<figure>
+  <img src="lancamentos-flilar-2026.jpg" alt="Iviny, Carlos Henrique e João Miguel" loading="lazy"/>
+  <figcaption>Autores que apresentaram seus livros durante a programação acompanhada pelo PPC. Fotos: Carlos Alberto / Paraíba ponto Cultural.</figcaption>
+</figure>
+
+<p>A escritora Iviny, de Campina Grande, apresentou <em>Mulheridades</em>, seu segundo livro. Construída a partir de um processo que atravessou também sua experiência no mestrado, a obra reúne poesia e inquietações propostas ao leitor. Antes de chegar a Lagoa de Roça, <em>Mulheridades</em> havia sido lançado na FLIP, em Paraty, e posteriormente em Campina Grande.</p>
+<p class="readmore"><a href="iviny.html">Leia a entrevista completa com Iviny →</a></p>
+
+<p>De Lagoa de Roça, o jovem escritor Carlos Henrique apresentou seu primeiro livro, <em>Canção dos Mantos</em>. A obra de fantasia acompanha um personagem que cresce em um universo onde a magia faz parte de sua família, embora ele próprio não possua esse atributo, enquanto precisa encontrar seu lugar em meio a conflitos, reinos e uma guerra que se aproxima.</p>
+<p class="readmore"><a href="carlos-henrique.html">Leia a entrevista completa com Carlos Henrique →</a></p>
+
+<p>João Miguel veio de Patos para lançar <em>Entre Rimas e Cordéis</em>, seu terceiro livro. O escritor começou a produzir em 2022, aos oito anos, e já levou seu trabalho a diferentes municípios paraibanos. Para João, escrever em cordel é também uma maneira de valorizar uma forma de expressão do Nordeste.</p>
+<p class="readmore"><a href="joao-miguel.html">Leia a entrevista completa com João Miguel →</a></p>
+
+<h2>Versos de feira, gritos de rua</h2>
+
+<p>A literatura também ganhou corpo, música e performance com a apresentação do Gambiarra Poética, coletivo de Itabaiana que vem circulando por municípios paraibanos.</p>
+
+<div class="photo-pair">
+  <figure><img src="gambiarra-poetica-01.jpg" alt="Gambiarra Poética na FLILAR" loading="lazy"/><figcaption>Gambiarra Poética durante a FLILAR 2026. Foto: Carlos Alberto / PPC.</figcaption></figure>
+  <figure><img src="gambiarra-poetica-02.jpg" alt="Gambiarra Poética na FLILAR" loading="lazy"/><figcaption>Gambiarra Poética durante a FLILAR 2026. Foto: Carlos Alberto / PPC.</figcaption></figure>
+</div>
+
+<p>O projeto nasceu de uma iniciativa do professor e poeta Erivelto Félix e ganhou sua configuração de espetáculo a partir do mote “Versos de feira, gritos de rua”, proposto pela poetisa e cordelista Cláudia Teixeira. Quatro poetas e uma sanfoneira levam para a cena elementos ligados à feira livre e à cultura popular itabaianense.</p>
+
+<p>Para Claudinha, o encontro provocado pelo espetáculo acontece também entre gerações: enquanto parte do público reconhece situações e referências que fizeram parte de sua própria experiência, os mais jovens entram em contato com histórias presentes na memória de pais e avós.</p>
+<p class="readmore"><a href="gambiarra-poetica.html">Leia a entrevista completa com Cláudia Teixeira sobre o Gambiarra Poética →</a></p>
+
+<h2>Arte produzida dentro da própria comunidade</h2>
+
+<p>A presença da comunidade na FLILAR não ficou restrita às atividades literárias. Artesanato, dança e trabalhos de artistas locais dividiram espaço com livros e apresentações. As próprias organizadoras destacaram que a festa vem incorporando manifestações existentes no município como forma de ampliar a participação da comunidade.</p>
+
+<p>Entre os participantes estava Jean Felipe, morador do município, com trabalhos produzidos a partir de materiais encontrados no cotidiano. Para Isabelly Chaves, sua participação ajuda a mostrar que a produção artística não está limitada aos espaços acadêmicos: materiais percebidos no dia a dia podem ganhar novos sentidos pelo olhar do artista.</p>
+
+<figure>
+  <img src="jean-felipe-flilar.jpg" alt="Jean Felipe e suas obras na FLILAR" loading="lazy"/>
+  <figcaption>Trabalho de Jean Felipe apresentado durante a FLILAR. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption>
+</figure>
+
+<h2>Da literatura à música</h2>
+
+<p>Ao longo da noite, diferentes linguagens dividiram a praça, compondo uma programação que transitou entre literatura, cultura popular, artes visuais e música.</p>
+
+<p>O encerramento musical ficou por conta da cantora campinense Eloisa Olinto, artista com trajetória ligada à música regional, ao samba e ao choro e que participou, em 2012, da primeira edição do <em>The Voice Brasil</em>.</p>
+
+<figure>
+  <img src="eloisa-olinto-flilar.jpg" alt="Eloisa Olinto na FLILAR" loading="lazy"/>
+  <figcaption>Eloisa Olinto durante a programação da FLILAR 2026. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption>
+</figure>
+
+<p>Entre livros lançados, trabalhos desenvolvidos nas escolas, poesia, dança, artes visuais e música, a noite acompanhada pelo Paraíba ponto Cultural mostrou uma festa construída no encontro entre escola e comunidade. Na praça, escritores dividiram espaço com estudantes, artistas locais e manifestações da cultura popular, fazendo da literatura uma das portas de entrada para uma programação cultural mais ampla.</p>
+
+<p>A quarta edição da FLILAR seguiu com atividades até o sábado, 19 de setembro de 2026, encerrando uma programação que, ao ocupar o espaço público, aproximou diferentes gerações, linguagens e formas de produzir cultura em Lagoa de Roça.</p>
+</article>
+
+<div class="materia-footer-note">
+  <p><strong>Texto e fotografias</strong><br/>Carlos Alberto — Paraíba ponto Cultural.</p>
+  <p><strong>Paraíba ponto Cultural</strong> — projeto editorial do Instituto Vinciano de Artes e Ciências.</p>
+</div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../layout-materia.js"></script>
+</body>
+</html>
