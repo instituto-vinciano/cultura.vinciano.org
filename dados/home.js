@@ -31,11 +31,11 @@
 
 const HOME = {
   "manchete": {
-    "categoria": "Literatura",
-    "titulo": "FLILAR ocupa a praça de Lagoa de Roça com literatura e cultura",
-    "resumo": "A quarta edição da festa reuniu escolas, escritores, artistas e manifestações da cultura popular, levando livros, música, dança e arte para o espaço público.",
+    "categoria": "Teatro",
+    "titulo": "Quando Augusto dos Anjos ganha corpo",
+    "resumo": "Em Eu, Augusto, Washington Silva transforma os versos do poeta paraibano em linguagem teatral. Apresentado na UFCG, o monólogo constrói, entre corpo, voz e poesia, um percurso que vai além da imagem sombria tantas vezes associada a Augusto dos Anjos.",
     "imagem": "assets/home/manchete.jpg",
-    "link": "materias/2026-09-18-flilar/index.html",
+    "link": "materias/2026-09-24-eu-augusto/index.html",
     "data": "19 de setembro de 2026"
   },
   "destaques": [
@@ -96,10 +96,10 @@ const HOME = {
       "link": "materias/2026-06-10-orquestra-jovem/index.html"
     },
     {
-      "titulo": "Nélida Campos lança livro em Campina Grande",
-      "resumo": "Livro de contos da escritora paraibana foi lançado no tradicional Sebo O Cata-Livros na Praça Clementino Procópio.",
+      "titulo": "FLILAR ocupa a praça de Lagoa de Roça com literatura e cultura",
+      "resumo": "A quarta edição da festa reuniu escolas, escritores, artistas e manifestações da cultura popular, levando livros, música, dança e arte para o espaço público.",
       "imagem": "assets/home/pauta-02.jpg",
-      "link": "materias/2026-07-22-nelida-campos/index.html"
+      "link": "materias/2026-09-18-flilar/index.html"
     },
     {
       "titulo": "Cidade Hades no Teatro Municipal Severino Cabral",

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Eu, Augusto: quando a poesia ganha corpo | Paraíba ponto Cultural</title>
+<meta content="Monólogo apresentado na UFCG transforma poemas de Augusto dos Anjos em percurso cênico entre palavra, corpo e diferentes leituras do poeta paraibano." name="description"/>
+<link href="../../styles.css" rel="stylesheet"/>
+<style>
+
+  .materia-page{
+    max-width:980px;
+    margin:0 auto;
+    padding:46px 24px 80px;
+  }
+  .materia-header{
+    max-width:900px;
+    margin:0 auto 30px;
+  }
+  .materia-category{
+    display:inline-block;
+    margin-bottom:12px;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.80rem;
+    font-weight:700;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+  }
+  .materia-title{
+    margin:0 0 18px;
+    font-family:var(--font-head,"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif);
+    font-size:clamp(2.4rem,5vw,4.7rem);
+    line-height:.98;
+    letter-spacing:-.02em;
+  }
+  .materia-summary{
+    max-width:820px;
+    margin:0 0 22px;
+    color:#444;
+    font-size:clamp(1.05rem,1.7vw,1.25rem);
+    line-height:1.5;
+  }
+  .materia-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 18px;
+    padding-top:15px;
+    border-top:1px solid #ddd;
+    color:#666;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.88rem;
+  }
+  .materia-cover{margin:30px auto 38px;}
+  .materia-cover img,.materia-body img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  .materia-cover figcaption,.materia-body figcaption{
+    margin-top:8px;
+    color:#666;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.82rem;
+    line-height:1.4;
+  }
+  .materia-body{
+    max-width:760px;
+    margin:0 auto;
+    font-size:1.08rem;
+    line-height:1.75;
+  }
+  .materia-body p{margin:0 0 1.35em;}
+  .materia-body figure{margin:32px 0;}
+  .materia-footer-note{
+    max-width:760px;
+    margin:48px auto 0;
+    padding-top:20px;
+    border-top:1px solid #ddd;
+    color:#666;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.88rem;
+    line-height:1.5;
+  }
+  .interview-photo{
+    width:min(100%,620px);
+    margin:32px auto;
+  }
+  .interview-photo.left,
+  .interview-photo.right{
+    float:none;
+    margin:32px auto;
+  }
+  .interview-photo img{width:100%;height:auto;display:block;}
+  .interview-q{
+    font-weight:700;
+    margin-top:1.7em !important;
+    margin-bottom:.7em !important;
+  }
+  .interview-a strong{
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+  }
+  .materia-body::after{content:"";display:block;clear:both;}
+  @media(max-width:700px){
+    .materia-page{padding:32px 18px 60px;}
+    .materia-title{font-size:clamp(2.1rem,12vw,3.4rem);}
+    .materia-body{font-size:1.02rem;}
+    .interview-photo.left,.interview-photo.right{
+      float:none;
+      width:100%;
+      margin:28px 0;
+    }
+  }
+
+
+  .materia-body h2{
+    margin:2.15em 0 .75em;
+    font-family:var(--font-head,"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif);
+    font-size:1.65rem; line-height:1.1;
+  }
+  .materia-body blockquote{
+    margin:30px 0; padding:2px 0 2px 20px;
+    border-left:3px solid #111; font-size:1.12rem; line-height:1.65;
+  }
+  .photo-placeholder,.photo-slot{
+    min-height:300px; display:flex; align-items:center; justify-content:center;
+    margin:32px 0; padding:24px; border:1px dashed #aaa; background:#f4f4f4;
+    color:#777; text-align:center;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif); font-size:.88rem;
+  }
+  .interview-link,.related-link{
+    margin:18px 0 30px;
+    font-family:var(--font-ui,"Barlow",Arial,sans-serif);
+    font-size:.92rem; font-weight:700;
+  }
+  .interview-link a,.related-link a{color:inherit;text-decoration:underline;text-underline-offset:3px;}
+
+
+  .materia-body .interview-link a,
+  .materia-body .related-link a{
+    color:inherit !important;
+    text-decoration-line:underline !important;
+    text-decoration-thickness:1px;
+    text-underline-offset:4px;
+  }
+
+
+  .materia-cover{
+    margin-bottom:52px;
+  }
+  .materia-body > .photo-placeholder:first-of-type,
+  .materia-body > .photo-slot:first-of-type,
+  .materia-body > figure:first-of-type{
+    margin-top:46px;
+  }
+
+
+  .materia-body .photo-placeholder + .photo-placeholder,
+  .materia-body figure + figure,
+  .materia-body .photo-placeholder + figure,
+  .materia-body figure + .photo-placeholder{
+    margin-top:72px !important;
+  }
+
+  /* Respiro específico entre a capa e o primeiro elemento visual do corpo */
+  .materia-cover{
+    margin-bottom:64px !important;
+  }
+  .materia-body > .photo-placeholder:first-child,
+  .materia-body > figure:first-child{
+    margin-top:56px !important;
+  }
+
+
+  .materia-cover{margin:30px auto 52px !important;}
+  .materia-body{padding-top:0;}
+
+
+  .materia-cover img,
+  .materia-body figure img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="materia-page">
+<header class="materia-header">
+  <div class="materia-category">TEATRO</div>
+  <h1 class="materia-title">Eu, Augusto: quando a poesia ganha corpo</h1>
+  <p class="materia-summary">Monólogo apresentado na UFCG transforma poemas de Augusto dos Anjos em percurso cênico e revela, entre a angústia e o deslumbramento, diferentes possibilidades de leitura do poeta paraibano.</p>
+  <div class="materia-meta">
+    <span>Texto e fotografias: Carlos Alberto — Paraíba ponto Cultural</span>
+    <time datetime="2026-09-24">24 de setembro de 2026</time>
+    <span>Campina Grande, PB</span>
+  </div>
+</header>
+
+<figure class="materia-cover">
+  <img src="eu-augusto-01.jpg" alt="Washington Silva em cena no monólogo Eu, Augusto"/>
+  <figcaption>Washington Silva em cena no monólogo <em>Eu, Augusto</em>, apresentado na UFCG. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption>
+</figure>
+
+<article class="materia-body">
+<p>Há mais de um século, os versos de Augusto dos Anjos ocupam um lugar singular na literatura brasileira. Em <em>Eu, Augusto</em>, eles fazem um movimento particular: deixam a página para ganhar corpo, voz e gesto. Sem construir uma biografia do poeta e sem acrescentar novas palavras às que ele escreveu, o espetáculo transforma poemas do livro <em>Eu</em> em uma narrativa cênica sobre a existência, a morte, a angústia — mas também sobre a vida e a própria arte.</p>
+
+<p>O monólogo foi apresentado em 24 de setembro no Centro de Extensão José Farias Nóbrega, no campus de Campina Grande da Universidade Federal de Campina Grande (UFCG), com Washington Silva em cena e direção de Celly de Freitas. Após a apresentação, uma roda de conversa reuniu os comentaristas <strong>José Ethan de Lucena Barbosa</strong> e <strong>Glacy Gonzales Gorski Garcia</strong>, além de abrir espaço para observações e perguntas do público.</p>
+
+<p>A matéria-prima do espetáculo é conhecida. Washington parte exclusivamente dos poemas de <em>Eu</em>, único livro publicado por Augusto dos Anjos em vida. A partir deles, realiza uma “costura narrativa” que reorganiza os textos para o palco. A intenção, segundo o ator, não é representar o Augusto biográfico, mas aquele que se expressa por meio do eu lírico de sua poesia, refletindo sobre questões da existência humana.</p>
+
+<p class="readmore"><a href="washington-silva.html">Leia a entrevista completa com Washington Silva →</a></p>
+
+<figure><img src="eu-augusto-02.jpg" alt="Washington Silva durante apresentação de Eu, Augusto" loading="lazy"/><figcaption>A montagem parte exclusivamente de poemas do livro <em>Eu</em>, de Augusto dos Anjos. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption></figure>
+
+<h2>Da página para o corpo</h2>
+
+<p>Transformar poesia em teatro exige mais do que recitar versos. Washington descreve um processo que envolve compreensão do texto, construção de cena, corpo e movimento. Trata-se, para ele, de transpor uma linguagem — a poesia — para outra, a linguagem teatral.</p>
+
+<p>É justamente nessa passagem que entra o trabalho de Celly de Freitas. A diretora conta que a proposta inicial partiu de Washington, que já havia estudado os poemas antes de convidá-la para a direção. Celly sintetiza sua tarefa por meio de uma imagem precisa: pegar os poemas e “colocar no corpo”, fazendo desse corpo o emissário das mensagens presentes nos versos de Augusto.</p>
+
+<p>A construção também exigiu escolhas. Durante a conversa com o público, Washington explicou que, embora muitos poemas apareçam integralmente, em outros casos foram selecionadas apenas algumas estrofes. Elas funcionam como ligações entre diferentes momentos e ajudam a construir uma narrativa, evitando que o espetáculo se torne apenas um recital de poemas isolados.</p>
+
+<figure><img src="eu-augusto-03.jpg" alt="Cena do monólogo Eu, Augusto na UFCG" loading="lazy"/><figcaption>Corpo, voz e movimento participam da transposição da poesia de Augusto dos Anjos para a linguagem teatral. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption></figure>
+
+<h2>Muitos Augustos em um só palco</h2>
+
+<p>Na conversa realizada após a apresentação, José Ethan chamou atenção para o caráter criativo dessa operação. Muitos espectadores poderiam conhecer alguns daqueles versos, observou, mas não da forma como Washington os apresentou naquela noite. Para ele, a performance cria algo novo a partir de um material preexistente e estabelece um percurso próprio pela obra.</p>
+
+<p>José Ethan lembrou que diferentes épocas produziram diferentes leituras de Augusto dos Anjos — diferentes “Augustos”. Há o poeta esquálido das fotografias, o formal, o sombrio, o tétrico e o atormentado. No espetáculo, porém, ele se surpreendeu também com momentos em que esse Augusto se mostra alegre, catártico e eufórico, capaz de se deslumbrar com a vida antes de novamente se confrontar com o sofrimento.</p>
+
+<p>Essa leitura encontra correspondência na própria relação de Washington com a obra do poeta. Professor e ator, ele conta que seu interesse por Augusto dos Anjos atravessou primeiro sua experiência como estudante de Letras e depois sua atuação docente. Para Washington, é insuficiente reduzir a obra à recorrência da morte: ela também contém uma reflexão sobre a vida e sobre “o poder da arte para abrandar, às vezes, as asperezas da nossa própria vida”.</p>
+
+<figure><img src="eu-augusto-04.jpg" alt="Roda de conversa após o monólogo Eu, Augusto" loading="lazy"/><figcaption>Após o espetáculo, a apresentação prosseguiu em uma roda de conversa com comentaristas e público. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption></figure>
+
+<h2>Quem interpreta quem?</h2>
+
+<p>A participação de Glacy Gonzales na conversa acrescentou outra perspectiva à noite. Psicanalista, ela afastou a ideia de utilizar a psicanálise para produzir um diagnóstico retrospectivo do poeta e propôs uma inversão na relação entre obra e interpretação.</p>
+
+<blockquote>“O lugar da psicanálise não é interpretar Augusto dos Anjos, é ele que nos interpreta.”</blockquote>
+
+<p>A partir dessa perspectiva, Glacy defendeu uma posição de aprendizado diante do artista: em vez de procurar classificar Augusto como depressivo, melancólico ou psicótico, interessa perceber aquilo que sua poesia consegue dizer sobre experiências que alcançam a condição humana.</p>
+
+<p>Em seu comentário, Glacy também destacou a diferença entre ler e ouvir os poemas. Para ela, quando falada, a poesia ganha outra ordem, marcada por sua musicalidade. A angústia presente na obra aparece ligada à consciência da transitoriedade da vida, mas o espetáculo também deixa emergir momentos de alegria e a própria arte como possibilidade de enfrentar as asperezas da existência.</p>
+
+<p class="readmore"><a href="glacy-celly.html">Leia a entrevista completa com Glacy Gonzales Gorski Garcia e Celly de Freitas →</a></p>
+
+<figure><img src="eu-augusto-05.jpg" alt="Eu, Augusto" loading="lazy"/><figcaption>O Centro de Extensão teve casa cheia superando seus 150 lugares. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption></figure>
+
+<h2>O teatro ocupa espaço na universidade</h2>
+
+<p>A apresentação de <em>Eu, Augusto</em> também se insere em um movimento de ampliação das linguagens artísticas presentes nas ações de extensão da UFCG. Para a pró-reitora de Extensão, Fernanda Leal, a universidade deve ser espaço tanto da linguagem científica quanto das linguagens artístico-culturais.</p>
+
+<p>Fernanda destacou a intenção de ampliar a presença das manifestações artístico-culturais nos espaços da instituição. A proposta, afirma, é contribuir para uma formação integral que alcance a comunidade acadêmica e também a comunidade externa.</p>
+
+<p>Luciene Melo, coordenadora de Arte e Cultura da UFCG, situa o teatro dentro de um processo que já vem alcançando outras expressões. A universidade possui uma tradição consolidada na música e as ações culturais recentes também passaram pelo cinema e pela dança. O teatro representa mais um passo na tentativa de contemplar diferentes linguagens artísticas.</p>
+
+<p class="readmore"><a href="fernanda-luciene.html">Leia a entrevista completa com Fernanda Leal e Luciene Melo →</a></p>
+
+<figure><img src="eu-augusto-06.jpg" alt="Fernanda Leal e Luciene Melo durante a apresentação de Eu, Augusto na UFCG" loading="lazy"/><figcaption>A apresentação integra o movimento de ampliação das linguagens artísticas nas ações de extensão da UFCG. Foto: Carlos Alberto / Paraíba ponto Cultural.</figcaption></figure>
+
+<h2>Um espetáculo em circulação</h2>
+
+<p><em>Eu, Augusto</em> já passou por diferentes espaços antes de chegar ao campus-sede da UFCG. Segundo Celly de Freitas, houve apresentações em João Pessoa, Cuité e festivais. Em Tibiri, Washington recebeu o prêmio de melhor ator e o espetáculo alcançou a terceira colocação. A diretora cita ainda a participação no festival Brodei Nordestina.</p>
+
+<p>A Companhia Em Cena participa como produtora do espetáculo e acolheu os ensaios em sua sala. Para o próximo ano, a equipe estuda, junto à Pró-Reitoria de Extensão, a possibilidade de chegar a outros espaços da UFCG, com Sumé e Cajazeiras entre os locais mencionados, embora ainda sem programação definida.</p>
+
+<p>Ao final da entrevista concedida ao Paraíba ponto Cultural, Washington expressou justamente o desejo de continuar levando o trabalho a outros lugares. Talvez seja também pela circulação que se complete o movimento iniciado pela montagem: retirar os poemas de uma posição apenas livresca sem abandonar as palavras de Augusto dos Anjos.</p>
+
+<p>Em <em>Eu, Augusto</em>, o texto permanece. O que muda é aquilo que acontece ao redor dele: a ordem, o corpo, a voz, o movimento, o som e a presença do público. Entre o Augusto que cada espectador conhecia antes de entrar e aquele que encontra no palco, outro Augusto pode surgir.</p>
+</article>
+
+<div class="materia-footer-note">
+  <p><strong>Texto e fotografias</strong><br/>Carlos Alberto — Paraíba ponto Cultural.</p>
+  <p><strong>Paraíba ponto Cultural</strong> — projeto editorial do Instituto Vinciano de Artes e Ciências.</p>
+</div>
+</main>
+
+<div id="site-footer"></div>
+<script src="../layout-materia.js"></script>
+</body>
+</html>
