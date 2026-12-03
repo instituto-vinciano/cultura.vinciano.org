@@ -57,11 +57,11 @@ const HOME = {
   "ultimas": [
     {
       "categoria": "Audiovisual",
-      "titulo": "Comunicurtas abre inscrições para sua 21ª edição",
-      "resumo": "Mostras competitivas recebem inscrições gratuitas até 30 de setembro. O Festival acontece de 24 a 29 de novembro, em Campina Grande.",
-      "data": "7 de setembro de 2026",
+      "titulo": "Tataguacine leva três dias de cinema e cultura a Queimadas",
+      "resumo": "Festival reúne mostras competitivas, oficinas e apresentações culturais entre 11 e 13 de dezembro.",
+      "data": "3 de dezembro de 2026",
       "hora": "",
-      "link": "materias/2026-09-07-comunicurtas/index.html"
+      "link": "materias/2026-12-03-tataguacine/index.html"
     },
     {
       "categoria": "Cultura pop",
